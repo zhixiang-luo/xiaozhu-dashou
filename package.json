@@ -14,8 +14,8 @@
     "typecheck": "pnpm -r typecheck"
   },
   "devDependencies": {
-    "typescript": "^7.0.2",
-    "vitest": "^5.0.5",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2",
     "zod": "^4.6.7"
   }
 }
